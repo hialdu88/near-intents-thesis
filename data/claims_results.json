@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-16T02:07:11Z",
+  "run_time": "2026-12-16T16:56:43Z",
   "tolerance_rule": "Dashboard rule, not a tolerance published in the thesis or brief. Green if the absolute relative difference |live-frozen|/|frozen| is at most 5%. Amber if it is more than 5% and at most 15%. Red if it is more than 15%. Unmeasured claims are not graded. Holders revenue is summed through 3 Nov 2026. 30-day coverage is retested at $3.51 and 1.312B supply.",
   "frozen_as_of": "13 Nov 2026",
   "errors": {},
@@ -52,10 +52,10 @@
       "id": "rev_30d",
       "claim": "Protocol revenue, 30 days",
       "frozen_value": 1840000.0,
-      "live_value": 2159685,
+      "live_value": 2153118,
       "unit": "USD",
       "status": "red",
-      "relative_difference": 0.17374184782608695,
+      "relative_difference": 0.17017282608695652,
       "source": "DefiLlama revenue total30d",
       "note": ""
     },
@@ -63,10 +63,10 @@
       "id": "rev_all",
       "claim": "Protocol revenue, all-time",
       "frozen_value": 9930000.0,
-      "live_value": 12231272.05,
+      "live_value": 12224705.05,
       "unit": "USD",
       "status": "red",
-      "relative_difference": 0.23174945115810683,
+      "relative_difference": 0.23108812185297087,
       "source": "DefiLlama revenue totalAllTime",
       "note": ""
     },
@@ -85,10 +85,10 @@
       "id": "take_30d",
       "claim": "Take rate, 30 days",
       "frozen_value": 4.875463698993111,
-      "live_value": 4.356122844541253,
+      "live_value": 4.342877089387097,
       "unit": "bp",
       "status": "amber",
-      "relative_difference": 0.10652132525550614,
+      "relative_difference": 0.10923814481810305,
       "source": "revenue / volume x 10,000",
       "note": "Frozen value is $1.84M / $3.774B, in basis points."
     },
@@ -96,10 +96,10 @@
       "id": "capture_30d",
       "claim": "Capture, 30 days",
       "frozen_value": 0.30413223140495865,
-      "live_value": 0.19244208898198345,
+      "live_value": 0.19185692623910905,
       "unit": "ratio",
       "status": "red",
-      "relative_difference": 0.36724204437989133,
+      "relative_difference": 0.3691660849203207,
       "source": "revenue / gross fees",
       "note": "Frozen value is $1.84M / $6.05M, not the published 30.5% rounding."
     },
@@ -107,10 +107,10 @@
       "id": "coverage_30d_at_351",
       "claim": "Coverage of issuance, 30 days, at frozen $3.51",
       "frozen_value": 0.1944502351006416,
-      "live_value": 0.22823437825724413,
+      "live_value": 0.22754038114099093,
       "unit": "ratio",
       "status": "red",
-      "relative_difference": 0.17374184782608706,
+      "relative_difference": 0.17017282608695666,
       "source": "30-day revenue / (1.312B x 2.5% x $3.51 x 30/365)",
       "note": "Retested at $3.51 so a live price move does not decide it."
     },
@@ -173,10 +173,10 @@
       "id": "buyback_wallet",
       "claim": "Buyback wallet balance",
       "frozen_value": 1770000.0,
-      "live_value": 2871318.2078477745,
+      "live_value": 2888864.8977460293,
       "unit": "NEAR",
       "status": "red",
-      "relative_difference": 0.622213676750155,
+      "relative_difference": 0.6321270608734629,
       "source": "NEAR RPC view_account buybacks.multisignature.near",
       "note": "Frozen 1.77M NEAR is from revenue.near.org, which marks its figures illustrative. Live is the on-chain amount field."
     },
@@ -238,7 +238,7 @@
   ],
   "onchain_buyback": {
     "account": "buybacks.multisignature.near",
-    "rpc_amount_near": 2871318.2078477745,
+    "rpc_amount_near": 2888864.8977460293,
     "rpc_error": null,
     "note": "On-chain amount from view_account. This is not a cost basis for holders revenue."
   }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "fetchedAt": "2026-12-16T02:07:04Z",
+  "fetchedAt": "2026-12-16T16:56:39Z",
   "sources": {
     "volume": {
       "url": "https://api.llama.fi/summary/dexs/near-intents",
@@ -16119,13 +16119,13 @@
           "Near Perps"
         ],
         "hasLabelBreakdown": true,
-        "total24h": 100641,
-        "total48hto24h": 85727,
-        "total7d": 425623,
-        "total30d": 2159685,
-        "total1y": 11286560.05,
-        "annualized1y": 11286560.05,
-        "totalAllTime": 12231272.05,
+        "total24h": 95847,
+        "total48hto24h": 83954,
+        "total7d": 419056,
+        "total30d": 2153118,
+        "total1y": 11279993.05,
+        "annualized1y": 11279993.05,
+        "totalAllTime": 12224705.05,
         "totalDataChart": [
           [
             1746835200,
@@ -18461,11 +18461,11 @@
           ],
           [
             1797206400,
-            85727
+            83954
           ],
           [
             1797292800,
-            100641
+            95847
           ]
         ],
         "totalDataChartBreakdown": [
@@ -23137,7 +23137,7 @@
             1797206400,
             {
               "Near": {
-                "NEAR Intents": 85727
+                "NEAR Intents": 83954
               }
             }
           ],
@@ -23145,33 +23145,33 @@
             1797292800,
             {
               "Near": {
-                "NEAR Intents": 100641
+                "NEAR Intents": 95847
               }
             }
           ]
         ],
-        "change_1d": 17.4,
+        "change_1d": 14.17,
         "chainBreakdown": {
           "Near": {
-            "total24h": 100641,
-            "total48hto24h": 85727,
-            "totalLastFullDay": 100641,
-            "total7d": 425623,
+            "total24h": 95847,
+            "total48hto24h": 83954,
+            "totalLastFullDay": 95847,
+            "total7d": 419056,
             "total14dto7d": 925922,
-            "total30d": 2159685,
+            "total30d": 2153118,
             "total60dto30d": 1696648,
-            "total1y": 11286560.05,
-            "annualized1y": 11286560.05,
+            "total1y": 11279993.05,
+            "annualized1y": 11279993.05,
             "total7DaysAgo": 52207,
             "total30DaysAgo": 36797,
-            "totalAllTime": 12231272.05,
-            "average1y": 30922.082328767126,
-            "monthlyAverage1y": 941268.1860876713,
-            "change_1d": 17.4,
-            "change_7d": 92.77,
-            "change_1m": 173.5,
-            "change_7dover7d": -54.03,
-            "change_30dover30d": 27.29
+            "totalAllTime": 12224705.05,
+            "average1y": 30904.09054794521,
+            "monthlyAverage1y": 940720.5162794521,
+            "change_1d": 14.17,
+            "change_7d": 83.59,
+            "change_1m": 160.48,
+            "change_7dover7d": -54.74,
+            "change_30dover30d": 26.9
           }
         }
       }
@@ -23252,13 +23252,13 @@
           "Near Perps"
         ],
         "hasLabelBreakdown": true,
-        "total24h": 100641,
-        "total48hto24h": 85727,
-        "total7d": 425623,
-        "total30d": 2159685,
-        "total1y": 10461041.05,
-        "annualized1y": 12899594.538006756,
-        "totalAllTime": 10461041.05,
+        "total24h": 95847,
+        "total48hto24h": 83954,
+        "total7d": 419056,
+        "total30d": 2153118,
+        "total1y": 10454474.05,
+        "annualized1y": 12891496.717060812,
+        "totalAllTime": 10454474.05,
         "totalDataChart": [
           [
             1746835200,
@@ -25594,11 +25594,11 @@
           ],
           [
             1797206400,
-            85727
+            83954
           ],
           [
             1797292800,
-            100641
+            95847
           ]
         ],
         "totalDataChartBreakdown": [
@@ -30270,7 +30270,7 @@
             1797206400,
             {
               "Near": {
-                "NEAR Intents": 85727
+                "NEAR Intents": 83954
               }
             }
           ],
@@ -30278,33 +30278,33 @@
             1797292800,
             {
               "Near": {
-                "NEAR Intents": 100641
+                "NEAR Intents": 95847
               }
             }
           ]
         ],
-        "change_1d": 17.4,
+        "change_1d": 14.17,
         "chainBreakdown": {
           "Near": {
-            "total24h": 100641,
-            "total48hto24h": 85727,
-            "totalLastFullDay": 100641,
-            "total7d": 425623,
+            "total24h": 95847,
+            "total48hto24h": 83954,
+            "totalLastFullDay": 95847,
+            "total7d": 419056,
             "total14dto7d": 925922,
-            "total30d": 2159685,
+            "total30d": 2153118,
             "total60dto30d": 1696648,
-            "total1y": 10461041.05,
-            "annualized1y": 12899594.538006756,
+            "total1y": 10454474.05,
+            "annualized1y": 12891496.717060812,
             "total7DaysAgo": 52207,
             "total30DaysAgo": 36797,
-            "totalAllTime": 10461041.05,
-            "average1y": 28660.386438356167,
-            "monthlyAverage1y": 872422.1631835618,
-            "change_1d": 17.4,
-            "change_7d": 92.77,
-            "change_1m": 173.5,
-            "change_7dover7d": -54.03,
-            "change_30dover30d": 27.29
+            "totalAllTime": 10454474.05,
+            "average1y": 28642.39465753425,
+            "monthlyAverage1y": 871874.4933753426,
+            "change_1d": 14.17,
+            "change_7d": 83.59,
+            "change_1m": 160.48,
+            "change_7dover7d": -54.74,
+            "change_30dover30d": 26.9
           }
         }
       }
@@ -57463,36 +57463,36 @@
         "name": "NEAR Intents",
         "id": "6225",
         "tvl_latest": {
-          "date": 1797385283,
-          "totalLiquidityUSD": 137314364
+          "date": 1797437675,
+          "totalLiquidityUSD": 132668121
         },
         "currentChainTvls": {
-          "Arbitrum": 3243876.5873,
-          "Base": 1998172.96114,
-          "Polygon": 1493345.45137,
-          "Avalanche": 46386.2671,
-          "Solana": 83705.69923,
-          "Bitcoin": 3971592.81819,
-          "Aurora": 67.49378,
-          "Doge": 361620.74769,
-          "Cardano": 68470.45042,
-          "Ripple": 767998.71649,
-          "Optimism": 232668.91307,
-          "Litecoin": 714482.59238,
-          "Binance": 199927.29021,
-          "Ethereum": 45899355.2459,
-          "Aptos": 33.87428,
-          "Sui": 213564.60346,
-          "Near": 64260801.74106,
-          "Berachain": 34044.28988,
-          "xDai": 1564482.99556,
-          "Monad": 152793.31013,
-          "X Layer": 18881.23165,
-          "ADI": 188.52971,
-          "TON": 728173.24152,
-          "Stellar": 385788.34857,
-          "Dash": 213613.92233,
-          "Tron": 10660327.42988
+          "Arbitrum": 3217223.2142,
+          "Base": 1877349.91814,
+          "Polygon": 1493474.91469,
+          "Avalanche": 46277.29753,
+          "Solana": 83698.90751,
+          "Ethereum": 45331468.8432,
+          "Bitcoin": 3815034.52023,
+          "Optimism": 217562.17361,
+          "Doge": 354487.03185,
+          "Aurora": 62.62667,
+          "Ripple": 787938.49425,
+          "Monad": 153049.33663,
+          "Litecoin": 954785.12177,
+          "Cardano": 66314.96164,
+          "Stellar": 384659.81296,
+          "TON": 725768.64049,
+          "Berachain": 33989.68756,
+          "Binance": 197205.98344,
+          "xDai": 1555334.83092,
+          "X Layer": 18103.58217,
+          "Aptos": 32.9815,
+          "Sui": 215615.09825,
+          "Near": 60570195.032,
+          "Dash": 204210.77351,
+          "Tron": 10364089.09543,
+          "ADI": 188.75012
         }
       }
     }
